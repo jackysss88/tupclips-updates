@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "notes": "Panel Model AI Lokal: pasang Stable Diffusion (DreamShaper 8 / Realistic Vision V5.1 Hyper Inpainting atau model kustom), Ollama + Gemma 3 4B, dan Parakeet langsung dari aplikasi. Unduhan bisa dilanjutkan, diverifikasi, dipantau, dan dibatalkan.",
-  "publishedAt": "2026-12-01T05:12:04Z",
-  "url": "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.0"
+  "version": "1.2.1",
+  "notes": "Perbaikan checksum DreamShaper 8 dan Realistic Vision V5.1 Hyper Inpainting: unduhan ±2 GB kini lolos verifikasi dan terpasang dengan benar. Panel Model AI Lokal tetap mendukung Stable Diffusion, Ollama + Gemma 3 4B, Parakeet, resume, dan pembatalan.",
+  "publishedAt": "2026-12-01T11:25:31Z",
+  "url": "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.1"
 }
