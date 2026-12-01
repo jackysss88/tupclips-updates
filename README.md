@@ -19,6 +19,13 @@ https://raw.githubusercontent.com/jackysss88/tupclips-updates/main/update.json
 
 Aplikasi memeriksa manifest ini saat dibuka. Notifikasi hanya menampilkan info dan tombol unduh; tidak ada instalasi otomatis.
 
+## Rilis terbaru
+
+- [TupClips 1.1.1](https://github.com/jackysss88/tupclips-updates/releases/tag/v1.1.1)
+- [SHA256SUMS](https://github.com/jackysss88/tupclips-updates/releases/download/v1.1.1/SHA256SUMS)
+
+Catatan: installer belum ditandatangani (unsigned). Windows SmartScreen dapat menampilkan peringatan.
+
 ## Merilis versi baru
 
 1. Build installer dari repo source privat.
