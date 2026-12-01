@@ -1,15 +1,12 @@
 # TupClips Updates
 
-Repo publik untuk **feed update dan installer TupClips**.
+Repo publik untuk **feed update TupClips**. Installer TupClips **tidak** disimpan di repo publik ini.
 
-Source code TupClips tetap privat di:
-
-- https://github.com/jackysss88/tupclips (private)
-
-Repo ini hanya berisi:
-
-- `update.json` — manifest yang dibaca aplikasi TupClips.
-- GitHub Releases — installer Windows/Linux dan `SHA256SUMS`.
+| Bagian | Lokasi | Akses |
+|---|---|---|
+| Source code | `https://github.com/jackysss88/tupclips` | Privat |
+| Manifest update | repo ini (`update.json`) | Publik |
+| Installer | `https://github.com/jackysss88/tupclips-downloads` | Privat, collaborator Read |
 
 ## Feed aplikasi
 
@@ -17,19 +14,26 @@ Repo ini hanya berisi:
 https://raw.githubusercontent.com/jackysss88/tupclips-updates/main/update.json
 ```
 
-Aplikasi memeriksa manifest ini saat dibuka. Notifikasi hanya menampilkan info dan tombol unduh; tidak ada instalasi otomatis.
+Manifest hanya memberi tahu versi baru dan halaman rilis. Installer diunduh dari repo privat oleh pengguna yang sudah diberi akses.
 
-## Rilis terbaru
+## Akses download
 
-- [TupClips 1.1.1](https://github.com/jackysss88/tupclips-updates/releases/tag/v1.1.1)
-- [SHA256SUMS](https://github.com/jackysss88/tupclips-updates/releases/download/v1.1.1/SHA256SUMS)
+1. Pemilik repo mengundang user sebagai collaborator di `tupclips-downloads` dengan role **Read**.
+2. User menerima invitation GitHub.
+3. User login ke GitHub, lalu membuka halaman release privat:
+   `https://github.com/jackysss88/tupclips-downloads/releases`
+4. Unduh installer dan verifikasi dengan `SHA256SUMS`.
 
-Catatan: installer belum ditandatangani (unsigned). Windows SmartScreen dapat menampilkan peringatan.
+Tanpa akun GitHub dan akses Read, halaman release privat akan tampil 404.
 
 ## Merilis versi baru
 
 1. Build installer dari repo source privat.
-2. Buat GitHub Release baru di repo ini, misalnya tag `v1.2.0`.
-3. Upload installer dan `SHA256SUMS`.
-4. Perbarui `update.json` agar `version`, `url`, dan `downloads` menunjuk ke rilis baru.
+2. Buat GitHub Release baru di repo privat `tupclips-downloads`.
+3. Upload installer dan `SHA256SUMS` ke release tersebut.
+4. Perbarui `update.json` di repo publik ini: `version`, `notes`, `url` ke halaman release privat.
 5. Commit dan push `update.json`.
+
+Jangan upload source code atau installer ke repo publik ini.
+
+Catatan: installer belum ditandatangani (unsigned). Windows SmartScreen dapat menampilkan peringatan.

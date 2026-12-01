@@ -1,11 +1,6 @@
 {
   "version": "1.1.1",
-  "notes": "Notifikasi update dan download manual untuk TupClips.",
+  "notes": "Download installer memerlukan akses ke repo privat tupclips-downloads. Hubungi pemilik repo untuk mendapatkan izin Read.",
   "publishedAt": "2026-12-01T03:30:00Z",
-  "url": "https://github.com/jackysss88/tupclips-updates/releases/tag/v1.1.1",
-  "downloads": {
-    "win-x64": "https://github.com/jackysss88/tupclips-updates/releases/download/v1.1.1/TupClips-1.1.1-win-x64.exe",
-    "linux-x64": "https://github.com/jackysss88/tupclips-updates/releases/download/v1.1.1/TupClips-1.1.1-linux-x86_64.AppImage",
-    "linux-deb": "https://github.com/jackysss88/tupclips-updates/releases/download/v1.1.1/TupClips-1.1.1-linux-amd64.deb"
-  }
+  "url": "https://github.com/jackysss88/tupclips-downloads/releases/tag/v1.1.1"
 }
