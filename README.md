@@ -6,7 +6,7 @@ Repo publik untuk **feed update TupClips**. Installer TupClips **tidak** disimpa
 |---|---|---|
 | Source code | `https://github.com/jackysss88/tupclips` | Privat |
 | Manifest update | repo ini (`update.json`) | Publik |
-| Installer | `https://github.com/jackysss88/tupclips-downloads` | Privat, collaborator Read |
+| Installer | `https://github.com/tupclips-download/tupclips-downloads` | Privat, tim `tupclips-downloaders` |
 
 ## Feed aplikasi
 
@@ -18,18 +18,19 @@ Manifest hanya memberi tahu versi baru dan halaman rilis. Installer diunduh dari
 
 ## Akses download
 
-1. Pemilik repo mengundang user sebagai collaborator di `tupclips-downloads` dengan role **Read**.
-2. User menerima invitation GitHub.
-3. User login ke GitHub, lalu membuka halaman release privat:
-   `https://github.com/jackysss88/tupclips-downloads/releases`
-4. Unduh installer dan verifikasi dengan `SHA256SUMS`.
+1. Owner organization `tupclips-download` mengundang user menjadi member organization.
+2. Owner menambahkan user ke tim `tupclips-downloaders`.
+3. User menerima invitation GitHub.
+4. User login ke GitHub, lalu membuka halaman release privat:
+   `https://github.com/tupclips-download/tupclips-downloads/releases`
+5. Unduh installer dan verifikasi dengan `SHA256SUMS`.
 
-Tanpa akun GitHub dan akses Read, halaman release privat akan tampil 404.
+Tanpa akun GitHub dan keanggotaan tim `tupclips-downloaders`, halaman release privat akan tampil 404.
 
 ## Merilis versi baru
 
 1. Build installer dari repo source privat.
-2. Buat GitHub Release baru di repo privat `tupclips-downloads`.
+2. Buat GitHub Release baru di repo privat organization `tupclips-download/tupclips-downloads`.
 3. Upload installer dan `SHA256SUMS` ke release tersebut.
 4. Perbarui `update.json` di repo publik ini: `version`, `notes`, `url` ke halaman release privat.
 5. Commit dan push `update.json`.
