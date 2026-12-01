@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.2",
-    "notes":  "Perbaikan instalasi Windows (auto VC++ Runtime DLL untuk Stable Diffusion \u0026 Whisper, Python 3.12 portabel otomatis untuk Neural ONNX, staging \u0026 ekstraksi ZIP lebih stabil), penghapusan Ollama, serta koneksi Claude \u0026 Codex/ChatGPT langsung memakai API Key tanpa perlu install CLI.",
-    "publishedAt":  "2026-12-01T16:58:09Z",
-    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.2"
+    "version":  "1.2.3",
+    "notes":  "Akselerasi GPU Encoder Windows/macOS (NVIDIA NVENC, Intel QSV, AMD AMF), WebGL D3D11 Windows, auto-tuning VRAM Stable Diffusion, tombol Tes Koneksi \u0026 Hapus API Key, fitur Tambah/Hapus Skill manual (SKILL.md), serta Script Writer fleksibel untuk semua skill tanpa lock.",
+    "publishedAt":  "2026-12-01T17:40:11Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.3"
 }
