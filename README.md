@@ -19,7 +19,7 @@ Manifest hanya memberi tahu versi baru dan halaman rilis. Installer diunduh dari
 ## Akses download
 
 1. Owner organization `tupclips-download` mengundang user menjadi member organization.
-2. Owner menambahkan user ke tim `tupclips-downloaders`.
+2. Owner menambahkan user ke tim [`tupclips-downloaders`](https://github.com/orgs/tupclips-download/teams/tupclips-downloaders).
 3. User menerima invitation GitHub.
 4. User login ke GitHub, lalu membuka halaman release privat:
    `https://github.com/tupclips-download/tupclips-downloads/releases`
