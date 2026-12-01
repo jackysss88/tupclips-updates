@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.5",
-    "notes":  "Sinkronisasi katalog model Antigravity CLI terbaru (Gemini 4 Hydrogen/Carbon/Neon + Claude 5.5), perbaikan Antigravity Default (Auto) \u0026 tombol Tes, pemetaan otomatis model lama, serta auto-fallback bila model ditolak agy.",
-    "publishedAt":  "2026-12-01T18:41:26Z",
-    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.5"
+    "version":  "1.2.6",
+    "notes":  "Perbaikan AI Chat agar tidak memunculkan pertanyaan klarifikasi ganda/hampir sama (deduplikasi pertanyaan serupa, pembersihan duplikat di teks reply vs kartu interaktif, serta anti-dobel kirim konfirmasi).",
+    "publishedAt":  "2026-12-01T18:47:37Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.6"
 }
