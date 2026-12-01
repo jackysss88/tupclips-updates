@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "notes": "Perbaikan checksum DreamShaper 8 dan Realistic Vision V5.1 Hyper Inpainting: unduhan ±2 GB kini lolos verifikasi dan terpasang dengan benar. Panel Model AI Lokal tetap mendukung Stable Diffusion, Ollama + Gemma 3 4B, Parakeet, resume, dan pembatalan.",
-  "publishedAt": "2026-12-01T11:25:31Z",
-  "url": "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.1"
+    "version":  "1.2.2",
+    "notes":  "Perbaikan instalasi Windows (auto VC++ Runtime DLL untuk Stable Diffusion \u0026 Whisper, Python 3.12 portabel otomatis untuk Neural ONNX, staging \u0026 ekstraksi ZIP lebih stabil), penghapusan Ollama, serta koneksi Claude \u0026 Codex/ChatGPT langsung memakai API Key tanpa perlu install CLI.",
+    "publishedAt":  "2026-12-01T16:58:09Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.2"
 }
