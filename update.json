@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.6",
-    "notes":  "Perbaikan AI Chat agar tidak memunculkan pertanyaan klarifikasi ganda/hampir sama (deduplikasi pertanyaan serupa, pembersihan duplikat di teks reply vs kartu interaktif, serta anti-dobel kirim konfirmasi).",
-    "publishedAt":  "2026-12-01T18:47:37Z",
-    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.6"
+    "version":  "1.2.7",
+    "notes":  "Antigravity Default ~5x lebih cepat (mencegah eror timeout di AI Chat \u0026 Script Writer), perpanjangan timeout naskah panjang, serta perbaikan menyeluruh teks \u0026 dropdown yang keluar frame di Script Writer.",
+    "publishedAt":  "2026-12-01T19:25:55Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.7"
 }
