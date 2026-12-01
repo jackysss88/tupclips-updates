@@ -33,5 +33,3 @@ Catatan: installer belum ditandatangani (unsigned). Windows SmartScreen dapat me
 3. Upload installer dan `SHA256SUMS`.
 4. Perbarui `update.json` agar `version`, `url`, dan `downloads` menunjuk ke rilis baru.
 5. Commit dan push `update.json`.
-
-Jangan upload source code ke repo ini.
