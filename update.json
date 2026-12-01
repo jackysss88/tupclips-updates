@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.4",
-    "notes":  "Auto-install 1-klik Antigravity CLI (agy) \u0026 OpenCode CLI di Pengaturan AI \u0026 Setup Dependensi, deteksi otomatis OpenCode Desktop Windows, sinkronisasi semua notifikasi eror terbaru (tanpa sisa referensi Gemma/Ollama), serta perbaikan deteksi kuota \u0026 retry AI Chat.",
-    "publishedAt":  "2026-12-01T18:10:29Z",
-    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.4"
+    "version":  "1.2.5",
+    "notes":  "Sinkronisasi katalog model Antigravity CLI terbaru (Gemini 4 Hydrogen/Carbon/Neon + Claude 5.5), perbaikan Antigravity Default (Auto) \u0026 tombol Tes, pemetaan otomatis model lama, serta auto-fallback bila model ditolak agy.",
+    "publishedAt":  "2026-12-01T18:41:26Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.5"
 }
