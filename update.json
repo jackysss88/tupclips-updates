@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.3",
-    "notes":  "Akselerasi GPU Encoder Windows/macOS (NVIDIA NVENC, Intel QSV, AMD AMF), WebGL D3D11 Windows, auto-tuning VRAM Stable Diffusion, tombol Tes Koneksi \u0026 Hapus API Key, fitur Tambah/Hapus Skill manual (SKILL.md), serta Script Writer fleksibel untuk semua skill tanpa lock.",
-    "publishedAt":  "2026-12-01T17:40:11Z",
-    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.3"
+    "version":  "1.2.4",
+    "notes":  "Auto-install 1-klik Antigravity CLI (agy) \u0026 OpenCode CLI di Pengaturan AI \u0026 Setup Dependensi, deteksi otomatis OpenCode Desktop Windows, sinkronisasi semua notifikasi eror terbaru (tanpa sisa referensi Gemma/Ollama), serta perbaikan deteksi kuota \u0026 retry AI Chat.",
+    "publishedAt":  "2026-12-01T18:10:29Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v1.2.4"
 }
