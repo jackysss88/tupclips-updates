@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "notes": "TupClips v2.0.0: Arsitektur lebih ringan (hapus Script Writer, AI Chat, Skills & Chrome), YouTube URL menyatu rapi di Auto-Clips bebas overflow, 7-Stage OpusClip Auto-Edit + Review Gallery + Batch Sidecar (.mp4/-seo.txt/.jpg), serta UX CapCut-Max (double-click edit teks di Preview, animasi In/Out/Loop, drag-and-drop efek/transisi, Safe Zone TikTok/Reels/Shorts, dan Auto-Proxy 720p).",
-  "publishedAt": "2026-12-02T05:06:00Z",
-  "url": "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v2.0.0"
+    "publishedAt":  "2026-12-02T05:23:10Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v2.0.1",
+    "version":  "2.0.1",
+    "notes":  "Perbaikan scroll panel kiri/kanan/modal, perbaikan pembersih cache (default Semua Umur, hapus folder sisa legacy \u0026 refresh pill Cache otomatis), serta peningkatan Ctrl/Shift+Wheel di Timeline."
 }
