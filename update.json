@@ -1,6 +1,6 @@
 {
-    "publishedAt":  "2026-12-02T10:27:36Z",
-    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v2.2.0",
-    "version":  "2.2.0",
-    "notes":  "Isolasi penuh per-timeline termasuk captions, style, BGM, SFX, header, watermark, framing, trim, SEO & video utama (anti bocor pasca Batch Export), peningkatan akurasi STT/captions (speech pre-filter, Whisper beam-size 5 + prompt, filter halusinasi, fix offset Auto-Subtitle & straddling filler cut), serta BGM/SFX kontekstual berbasis genre (anti Phonk & meme SFX pada podcast/edukasi, fix koordinat transkrip Stage 7)."
+    "publishedAt": "2026-12-02T15:16:15Z",
+    "url": "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v2.2.1",
+    "version": "2.2.1",
+    "notes": "Perbaikan transkripsi lokal Whisper di Linux (mempertahankan symlink pustaka .so saat instalasi Whisper/SD dan auto-repair symlink rusak dari v2.2.0). Pengguna Windows tidak terdampak dan tetap aman memakai v2.2.0."
 }
