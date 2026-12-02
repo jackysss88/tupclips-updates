@@ -1,6 +1,6 @@
 {
-    "publishedAt":  "2026-12-02T05:23:10Z",
-    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v2.0.1",
-    "version":  "2.0.1",
-    "notes":  "Perbaikan scroll panel kiri/kanan/modal, perbaikan pembersih cache (default Semua Umur, hapus folder sisa legacy \u0026 refresh pill Cache otomatis), serta peningkatan Ctrl/Shift+Wheel di Timeline."
+    "publishedAt":  "2026-12-02T09:03:18Z",
+    "url":  "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v2.1.0",
+    "version":  "2.1.0",
+    "notes":  "OpusClip AI Reframe (Active-Speaker + Dynamic 1P/2P anti bar hitam), 1-Klik Auto-Edit Talking Video (4 preset + Studio Voice + micro-fade 15ms), 14 Model Visual Text/Header (CapCut Pro + HyperFrames), per-clip SEO UTF-8 BOM & filter tag bersih, VBV bitrate cap (MP4 60% lebih ringan), B-Roll visual bersih, proxy atomik, serta fix UltraFace ONNX FFmpeg PATH di Windows."
 }
