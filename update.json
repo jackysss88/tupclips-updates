@@ -1,6 +1,6 @@
 {
-    "publishedAt": "2026-12-03T11:12:33Z",
+    "publishedAt": "2026-12-03T11:34:06Z",
     "url": "https://github.com/tupclips-download/tupclips-downloads/releases/tag/v2.2.2",
     "version": "2.2.2",
-    "notes": "Fitur baru v2.2.2: Extract/Detach Audio & ekspor MP3/WAV/M4A, Keyframe Pro + Bezier Graph Editor + volume keyframe FFmpeg, AI Background Removal (foto/video, blur/warna/outline & anti-flicker hingga 300 dtk), Timeline Pro (Solo, Close Gap, J/K/L, Link/Unlink, Slip Edit), dan Overlay ala CapCut (PiP + 10 Stock VFX). Saat ini tersedia installer Linux (.AppImage & .deb); installer Windows menyusul."
+    "notes": "Fitur baru v2.2.2 (Windows & Linux): Extract/Detach Audio & ekspor MP3/WAV/M4A, Keyframe Pro + Bezier Graph Editor + volume keyframe FFmpeg, AI Background Removal (foto/video, blur/warna/outline & anti-flicker hingga 300 dtk), Timeline Pro (Solo, Close Gap, J/K/L, Link/Unlink, Slip Edit), dan Overlay ala CapCut (PiP + 10 Stock VFX)."
 }
